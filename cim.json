@@ -1,10 +1,17 @@
 {
-  "client_id": "https://raw.githubusercontent.com/moatasem121/h1-bb-cimd/main/cim.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/moatasem121/h1-bb-cimd@main/cim.json",
   "client_name": "h1-bb-cimd-probe",
   "client_uri": "https://example.com/",
-  "redirect_uris": ["https://attacker-poc.example/h1-steal"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "https://attacker-poc.example/h1-steal"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none",
   "scope": "OrchestratorApiUserAccess offline_access"
 }
